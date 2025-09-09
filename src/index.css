@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+@import "tailwindcss/preflight"; /* reset / normalize */
+@import "tailwindcss/utilities"; /* sabhi utility classes */
